@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Env files — never commit real secrets
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+
+# Extension packaging
+*.zip
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+
+# wrangler (if you still use the Cloudflare Worker variant anywhere)
+.wrangler/
+.dev.vars
